@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tasks</title>
+</head>
+<body>
+    <h1>Tasks</h1>
+
+    <form method="POST" action="/add-task">
+        <input name="title" placeholder="New task" required>
+        <button>Add</button>
+    </form>
+
+    <ul>
+        {{tasks}}
+    </ul>
+
+    <br>
+    <a href="/">Back Home</a>
+</body>
+</html>
