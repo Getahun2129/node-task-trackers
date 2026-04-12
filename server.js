@@ -34,7 +34,13 @@ const server = http.createServer((req, res) => {
         res.writeHead(200, { "Content-Type": "text/html" });
         return res.end(html);
     }
-
+     
+    // style
+    if (req.url === "/style.css") {
+    const css = fs.readFileSync("./public/style.css");
+    res.writeHead(200, { "Content-Type": "text/css" });
+    return res.end(css);
+     }
     // ADD TASK
     if (req.url === "/add-task" && req.method === "POST") {
         let body = "";
