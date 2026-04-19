@@ -7,7 +7,7 @@ body {
 }
 
 h1 {
-    background: #333333bb;
+    background: #333333af;
     color: white;
     padding: 15px;
 }
@@ -31,7 +31,7 @@ button {
 }
 
 button:hover {
-    background: #0056b3;
+    background: #0062b3;
 }
 
 ul {
